@@ -1,0 +1,8 @@
+Welcome to the pyGUI wiki!
+
+I designed an interface that allows loading open source Python scientific libraries, thus facilitating access to a plethora of tools to create mathematical models and interpret data for specific domains such as business, economic or social sciences. 
+
+For this particular application, I have used the v2.7 of Python, GTK+ v2.0, v.3.8 of Glade, v.3.8.1 of Eclipse.
+
+After the GTK+ libraries had been imported, I have used the Builder constructor for generating a new window like object. After all actions being caught with the proper methods (on_window1_destroy, on_button1_clicked, etc.), the main window is showed and the gtk main loop starts to catch signals. When the right button is clicked, the modal window with the appropiate plot pops in.
+
