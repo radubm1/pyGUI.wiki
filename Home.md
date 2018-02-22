@@ -19,3 +19,9 @@ When the desired button from the toolbar is clicked, the modal window with the a
 We performed a simple data series analysis on a .CSV data file using the describe () method applied to the df dataframe object:
 
 ![](https://github.com/radubm1/pyGUI/blob/master/myproj/radum/stat1.png)
+
+For a complex analysis we used the summary () method applied to a m object that implements the least squares method in estimating the regression equation parameters:
+
+![](https://github.com/radubm1/pyGUI/blob/master/myproj/radum/stat2.png)
+
+Thank you!
