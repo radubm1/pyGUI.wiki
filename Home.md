@@ -16,4 +16,6 @@ When the desired button from the toolbar is clicked, the modal window with the a
 
 ![plot](https://github.com/radubm1/pyGUI/blob/master/myproj/radum/pyGUI_plot.png?raw=true)
 
+We performed a simple data series analysis on a .CSV data file using the describe () method applied to the df dataframe object:
 
+![](https://github.com/radubm1/pyGUI/blob/master/myproj/radum/stat1.png)
