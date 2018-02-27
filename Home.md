@@ -1,4 +1,4 @@
-Welcome to the pyGUI wiki!
+## Welcome to the pyGUI wiki!
 
 I designed an interface that allows loading open source Python scientific libraries, thus facilitating access to a plethora of tools to create mathematical models and interpret data for specific domains such as business, economic or social sciences. 
 
