@@ -2,7 +2,19 @@ Welcome to the pyGUI wiki!
 
 I designed an interface that allows loading open source Python scientific libraries, thus facilitating access to a plethora of tools to create mathematical models and interpret data for specific domains such as business, economic or social sciences. 
 
-For this particular application, I have used the v2.7 of Python, GTK+ v2.0, v.3.8 of Glade, v.3.8.1 of Eclipse.
+For this particular application, I have used the v2.7 of Python, GTK+ v2.0, v.3.8 of Glade, v.3.8.1 of Eclipse. 
+
+Important!
+In order to use this GUI, please make sure you have installed all the packages/modules needed:
+sudo apt-get install python2.7
+sudo apt-get install python-setuptool
+sudo apt-get install python-tk
+sudo apt-get install python-pip
+    pip install --upgrade pip
+    pip install -U scikit-learn
+    pip install statsmodels
+    pip install pandas
+    pip install matplotlib or apt-get install python-matplotlib
 
 ![Interface](https://github.com/radubm1/pyGUI/blob/master/myproj/radum/pyGUI.png?raw=true)
 
