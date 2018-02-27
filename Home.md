@@ -6,15 +6,15 @@ For this particular application, I have used the v2.7 of Python, GTK+ v2.0, v.3.
 
 Important!
 In order to use this GUI, please make sure you have installed all the packages/modules needed:
-sudo apt-get install python2.7
-sudo apt-get install python-setuptool
-sudo apt-get install python-tk
-sudo apt-get install python-pip
-    pip install --upgrade pip
-    pip install -U scikit-learn
-    pip install statsmodels
-    pip install pandas
-    pip install matplotlib or apt-get install python-matplotlib
+`sudo apt-get install python2.7`
+`sudo apt-get install python-setuptool`
+`sudo apt-get install python-tk`
+`sudo apt-get install python-pip`
+    `pip install --upgrade pip`
+    `pip install -U scikit-learn`
+    `pip install statsmodels`
+    `pip install pandas`
+    `pip install matplotlib or apt-get install python-matplotlib`
 
 ![Interface](https://github.com/radubm1/pyGUI/blob/master/myproj/radum/pyGUI.png?raw=true)
 
