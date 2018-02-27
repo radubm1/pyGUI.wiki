@@ -4,7 +4,7 @@ I designed an interface that allows loading open source Python scientific librar
 
 For this particular application, I have used the v2.7 of Python, GTK+ v2.0, v.3.8 of Glade, v.3.8.1 of Eclipse. 
 
-Important!
+### Important!
 In order to use this GUI, please make sure you have installed all the packages/modules needed:
 `sudo apt-get install python2.7`
 `sudo apt-get install python-setuptool`
