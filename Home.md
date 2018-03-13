@@ -37,4 +37,4 @@ For a complex analysis I used the summary () method applied to an object that im
 ![](https://github.com/radubm1/pyGUI/blob/master/myproj/radum/stat2.png)
 
 ### Thank you,
-Radu M.
+Radu
